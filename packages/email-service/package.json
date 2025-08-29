@@ -1,0 +1,22 @@
+{
+  "name": "@zuora-checkout/email-service",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.0",
+    "handlebars": "^4.7.8",
+    "@zuora-checkout/shared-types": "*"
+  },
+  "devDependencies": {
+    "@types/nodemailer": "^6.4.0",
+    "@types/handlebars": "^4.1.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "courseId": "PROF-QUAL-001",
+  "title": "Professional Business Analysis Certificate",
+  "description": "12-week intensive certification program covering business analysis fundamentals, requirements gathering, stakeholder management, and process improvement techniques. Learn from industry experts and gain practical skills through real-world case studies.",
+  "price": 2499.00,
+  "currency": "GBP",
+  "sessions": [
+    {
+      "sessionId": "Q1-2025",
+      "startDate": "2025-01-15",
+      "endDate": "2025-04-15", 
+      "maxStudents": 30,
+      "currentEnrollments": 12
+    },
+    {
+      "sessionId": "Q2-2025",
+      "startDate": "2025-04-15",
+      "endDate": "2025-07-15", 
+      "maxStudents": 30,
+      "currentEnrollments": 5
+    },
+    {
+      "sessionId": "Q3-2025",
+      "startDate": "2025-07-15",
+      "endDate": "2025-10-15", 
+      "maxStudents": 30,
+      "currentEnrollments": 0
+    },
+    {
+      "sessionId": "Q4-2025",
+      "startDate": "2025-10-15",
+      "endDate": "2026-01-15", 
+      "maxStudents": 30,
+      "currentEnrollments": 0
+    }
+  ]
+}
